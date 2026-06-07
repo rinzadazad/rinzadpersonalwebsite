@@ -1,0 +1,11 @@
+# Netlify configuration file for the personal website
+[build]
+  # Publish directory containing index.html and static assets
+  publish = "."
+
+# SPA Routing: Redirect all routes to index.html for client-side routing fallback.
+# Netlify will only apply this redirect if the requested file/path doesn't exist on disk.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
